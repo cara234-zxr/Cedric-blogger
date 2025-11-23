@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05. Future Plan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FDFBF7;
+            --text-main: #3E2723;
+            --amber: #B8860B;
+            --line: #D7CCC8;
+        }
+
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--bg-color); 
+            color: var(--text-main); 
+            font-family: 'Noto Serif SC', serif; 
+        }
+
+        /* 顶部导航 (保持一致) */
+        .nav-bar { 
+            padding: 20px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            position: sticky; 
+            top: 0; 
+            background: rgba(253, 251, 247, 0.98); 
+            z-index: 100; 
+            border-bottom: 1px solid var(--line); 
+        }
+        .back-link { text-decoration: none; color: var(--amber); font-weight: bold; font-family: 'Playfair Display'; }
+        
+        /* 页面标题 */
+        .page-header {
+            padding: 30px 20px 10px;
+        }
+        .page-title { 
+            font-size: 1.6rem; 
+            font-family: 'Playfair Display'; 
+            margin: 0; 
+            color: var(--text-main); 
+        }
+        .subtitle { 
+            margin-top: 5px; 
+            color: #8D6E63; 
+            font-size: 0.9rem; 
+            font-style: italic; 
+        }
+
+        /* 规划列表容器 */
+        .plan-container {
+            padding: 20px 20px 60px;
+        }
+
+        /* 单个规划卡片 */
+        .plan-item {
+            position: relative;
+            padding-bottom: 40px;
+            border-left: 2px dashed var(--line); /* 左侧虚线连接 */
+            padding-left: 25px;
+            margin-left: 10px;
+        }
+
+        .plan-item:last-child {
+            border-left: none; /* 最后一个去掉线 */
+        }
+
+        /* 时间点圆点 */
+        .plan-dot {
+            position: absolute;
+            left: -6px;
+            top: 5px;
+            width: 10px;
+            height: 10px;
+            background-color: var(--bg-color);
+            border: 2px solid var(--amber);
+            border-radius: 50%;
+        }
+
+        /* 年份/阶段标题 */
+        .plan-year {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--amber);
+            font-weight: bold;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+
+        /* 内容布局：左文右图 */
+        .plan-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .plan-text {
+            flex: 1;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            text-align: justify;
+            color: #5D4037;
+        }
+
+        /* 小图片样式 */
+        .plan-img {
+            width: 100px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 3px solid #fff;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+            filter: sepia(20%);
+            flex-shrink: 0; /* 防止图片被挤压 */
+        }
+
+        /* 底部联系框 */
+        .contact-area {
+            background-color: #fff;
+            border: 1px solid var(--amber);
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(184, 134, 11, 0.1);
+        }
+
+        .contact-btn-large {
+            display: inline-block;
+            background-color: var(--amber);
+            color: #fff;
+            padding: 10px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 4px 6px rgba(184, 134, 11, 0.3);
+            font-family: 'Playfair Display';
+            letter-spacing: 1px;
+        }
+        
+        /* 悬浮电话按钮 */
+        .contact-float { 
+            position: fixed; 
+            bottom: 20px; 
+            right: 20px; 
+            background: var(--amber); 
+            color: #fff; 
+            width: 50px; 
+            height: 50px; 
+            border-radius: 50%; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            text-decoration: none; 
+            box-shadow: 0 4px 12px rgba(184, 134, 11, 0.4); 
+            font-size: 20px; 
+            z-index: 200;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <a href="index.html" class="back-link">← Home</a>
+        <span style="font-family:'Playfair Display'; color:#B8860B;">05 / 05</span>
+    </nav>
+
+    <div class="page-header">
+        <h1 class="page-title">未来规划</h1>
+        <p class="subtitle">Roadmap & Vision</p>
+    </div>
+
+    <div class="plan-container">
+        
+        <!-- Step 1 -->
+        <div class="plan-item">
+            <div class="plan-dot"></div>
+            <div class="plan-year">2025</div>
+            <div class="plan-content">
+                <div class="plan-text">
+                    <strong>“丝路回响”计划：</strong><br>
+                    启动年度大项目，重走河西走廊。从西安出发，经敦煌、哈密，最终抵达喀什。重点记录沿途消失的古城与非遗手工艺。
+                </div>
+                <!-- 小图片：沙漠/骆驼/路 -->
+                <img src="https://images.unsplash.com/photo-1545167622-3a6ac156bb0f?q=80&w=300&auto=format&fit=crop" class="plan-img" alt="Silk Road">
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="plan-item">
+            <div class="plan-dot"></div>
+            <div class="plan-year">2026</div>
+            <div class="plan-content">
+                <div class="plan-text">
+                    <strong>个人工作室成立：</strong><br>
+                    在杭州建立线下影像空间。不仅作为后期基地，更是一个开放的“城市会客厅”，定期举办小型看片会与文化沙龙。
+                </div>
+                <!-- 小图片：工作室/相机 -->
+                <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=300&auto=format&fit=crop" class="plan-img" alt="Studio">
+            </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="plan-item">
+            <div class="plan-dot"></div>
+            <div class="plan-year">Long Term</div>
+            <div class="plan-content">
+                <div class="plan-text">
+                    <strong>出版与策展：</strong><br>
+                    精选这五年的行摄作品，出版摄影集《光影里的文明》。并在西湖边举办同名个人摄影展，让线上的流量转化为线下的温度。
+                </div>
+                <!-- 小图片：画廊/书 -->
+                <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?q=80&w=300&auto=format&fit=crop" class="plan-img" alt="Exhibition">
+            </div>
+        </div>
+
+        <!-- 底部呼吁 -->
+        <div class="contact-area">
+            <h3 style="color: var(--text-main); margin-bottom: 10px;">Looking for Partners</h3>
+            <p style="font-size: 0.9rem; color: #5D4037; margin-bottom: 20px;">
+                一个人的路途是探险，一群人的路途是征程。<br>期待品牌方与志同道合的你。
+            </p>
+            <a href="tel:+8615382360117" class="contact-btn-large">联系我合作</a>
+        </div>
+
+    </div>
+
+    <!-- 右下角悬浮按钮 -->
+    <a href="tel:+8615382360117" class="contact-float">📞</a>
+
+</body>
+</html>
